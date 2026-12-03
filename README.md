@@ -20,7 +20,7 @@ I'm a Miami-based product manager moving into AI product work after years runnin
 | **63** | Claude skills I wrote or substantially rebuilt, plus 2 plugins (one bundles 13 of the skills) and 3 Claude Code mods |
 | **6** | written playbooks that govern how the builds run |
 | **19** | numbered lessons in a ledger, each one a mistake I only want to make once |
-| **35** | project repos started since December 2025, 27 of them private |
+| **35** | project repos started since March 2026, 27 of them private |
 
 **Where the 11,000 contributions went.** GitHub counts about 11,000 contributions from me in the last year, and 98% of them sit in private repos. Three long-running products account for most of it, at roughly 5,400, 2,700 and 2,600 commits each. A large share of those commits were written by coding agents working to my specs, tests and review gates. Commit count measures activity, not value, so the proof lines below use other numbers.
 
