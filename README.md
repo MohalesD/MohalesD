@@ -1,12 +1,32 @@
 # (Mo)hales Eddie Deis
 
-**I build AI products for people who work alone, and I prove they work with evals before I claim anything.**
+**I build AI products for people who work alone or in very small teams, and I prove they work with evals before I claim anything.**
 
-I'm a Miami-based product manager moving into AI product work after years running people operations for small firms. I ship small, measure what changed, and write down what broke. The three products below are real, in use, and at different stages.
+I'm a Miami-based product manager moving into AI product work after years running people operations for small firms. I ship small, measure what changed, and write down what broke. Most of what I build lives in private repos because it runs inside real businesses, so this page shows four products in detail and counts the rest.
 
-> **Work in progress.** This README, my GitHub profile, and my portfolio are still being built. Public links to my evals, product design work, and agentic engineering playbooks are coming soon.
+> **Work in progress.** Public links to my evals, product design work, and agentic engineering playbooks are coming soon.
 
 ---
+
+## The last twelve months, counted
+
+| | |
+|---|---|
+| **10** | full-stack apps with a database and sign-in, from early prototypes to products with daily users |
+| **11** | single-file tools and small utilities, most shipped in under a week |
+| **3** | live dashboards and interactive artifacts, including a commercial command center and a strategy game board |
+| **12+** | agent loops on a schedule, covering daily briefs, commercial reviews, weekly strategy builds and follow-up tracking |
+| **5** | design systems |
+| **63** | Claude skills I wrote or substantially rebuilt, plus 2 plugins (one bundles 13 of the skills) and 3 Claude Code mods |
+| **6** | written playbooks that govern how the builds run |
+| **19** | numbered lessons in a ledger, each one a mistake I only want to make once |
+| **35** | project repos started since December 2025, 27 of them private |
+
+**Where the 11,000 contributions went.** GitHub counts about 11,000 contributions from me in the last year, and 98% of them sit in private repos. Three long-running products account for most of it, at roughly 5,400, 2,700 and 2,600 commits each. A large share of those commits were written by coding agents working to my specs, tests and review gates. Commit count measures activity, not value, so the proof lines below use other numbers.
+
+---
+
+## Four products up close
 
 ### AI Builder Journal · live
 Solo builders lose ideas between sessions. A journal that captures notes by typing, voice, or live transcription, turns raw ideas into structured prompts, tracks builds, and hands ideas to Ada Coach for discovery.
@@ -22,13 +42,36 @@ Early-stage founders and product people skip customer discovery or run it badly.
 A luxury real estate firm's onboarding was paperwork and email chains. A branded portal that turns a new hire's first weeks into a guided experience, then grows into a directory, org chart, and employee lifecycle hub through offboarding.
 **Proof:** the same product was cloned and rebranded for a prospect in under one hour, against a 30 to 45 minute target for future deployments. A sanitized demo with synthetic people is coming.
 
+### Talent Brand Studio · open beta
+Consultants and small recruiting teams are asked for employer branding with no designer and no copywriter. It reads a company's website and brand guideline PDF, translates the consumer brand into an employer brand kit, then drafts a four-week recruiting campaign, designed post cards, and a careers page, all in that company's own colors and fonts.
+**Proof:** spec to live beta in 6 days, against a 7-day target. Tests written first caught 11 real bugs, and independent reviews with no build context found at least 78 more issues. The same build showed me where tests stop: every AI call was broken for days while all of them passed.
+[Live app](https://talent-brand-studio.vercel.app) · open to try for a limited time
+
 ---
 
-### Coming soon
-Public links to my evals, product design work, and agentic engineering playbooks.
+## How I build
 
-**How I work:** evals before claims. Merged is not deployed. Everything versioned.
+I treat the AI coding setup as a product of its own. The model is one part. The harness around it (the instructions, skills, hooks, review gates and memory it works inside) decides whether a long agent run ends in working software or in confident nonsense. Most of my learning this year has been harness engineering: finding where an agent needs a wall, where it needs a checklist, and where it needs to be left alone.
+
+That work is written down as playbooks, and every build runs under them:
+
+- **Rigor follows blast radius.** Sign-in, permissions, data isolation and AI output handling get the strictest tier. A settings screen does not.
+- **Whoever writes the tests doesn't write the code.** A separate agent writes failing tests from the spec, blind to the implementation.
+- **Fresh eyes before merge.** A reviewer with no build context reads every risky change. Those reviews have found more than my tests have.
+- **"Not run" is a result.** A check that didn't run is reported as NOT RUN, never implied as a pass.
+- **Route the model to the step.** The strongest model for architecture and review, a faster one for mechanical work.
+- **Versions sit side by side.** Specs, decisions and changelogs are append-only, so I can always see what changed and why.
+
+Each playbook started as a retrospective on a build that went wrong somewhere. They get revised when a build proves them wrong again.
+
+## Still working on
+
+- A sanitized public demo of the Welcome Portal with synthetic people
+- Publishing my evals, playbooks and build retrospectives
+- Bring-your-own-key access for Talent Brand Studio, so the beta can stay open
+- Latency and cost-per-session instrumentation for Ada Coach
+- Setting the rigor tier per build, after one small build got production-platform treatment it didn't need
 
 [LinkedIn](https://www.linkedin.com/in/mohalesdeis)
 
-*Last updated: 2026-10-20*
+*Last updated: 2026-12-01*
