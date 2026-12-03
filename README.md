@@ -8,7 +8,7 @@ I'm a Miami-based product manager moving into AI product work after years runnin
 
 ---
 
-## The last twelve months, counted
+## The last nine months, counted
 
 | | |
 |---|---|
