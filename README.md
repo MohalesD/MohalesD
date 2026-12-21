@@ -64,6 +64,17 @@ That work is written down as playbooks, and every build runs under them:
 
 Each playbook started as a retrospective on a build that went wrong somewhere. They get revised when a build proves them wrong again.
 
+## Playthings
+
+Small things I build because I wanted one. No client, no roadmap.
+
+[![MoSnip: a selection frame around a Miami sunset with a lifeguard tower and palm trees](https://mohales-deis.vercel.app/playthings/mosnip.png)](https://mohales-deis.vercel.app/playthings/)
+
+**MoSnip** is a snipping tool that's there the moment I press the key. The built-in Windows one kept opening late, and it was worst in webinars, so I made my own. The whole program is 62 KB. It can also watch a webinar and save each new slide by itself.
+[See the Playthings](https://mohales-deis.vercel.app/playthings/) · [Read the manual](https://mohales-deis.vercel.app/playthings/mosnip/)
+
+---
+
 ## Still working on
 
 - A sanitized public demo of the Welcome Portal with synthetic people
@@ -74,4 +85,4 @@ Each playbook started as a retrospective on a build that went wrong somewhere. T
 
 [LinkedIn](https://www.linkedin.com/in/mohalesdeis)
 
-*Last updated: 2026-12-01*
+*Last updated: 2026-12-20*
