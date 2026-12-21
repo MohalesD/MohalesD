@@ -73,7 +73,7 @@ Small things I build because I wanted one. No client, no roadmap.
 **MoSnip** is a snipping tool that's there the moment I press the key. The built-in Windows one kept opening late, and it was worst in webinars, so I made my own. The whole program is 62 KB. It can also watch a webinar and save each new slide by itself.
 [See the Playthings](https://mohales-deis.vercel.app/playthings/) · [Read the manual](https://mohales-deis.vercel.app/playthings/mosnip/)
 
-[![PC Vitals: a cut-paper Miami skyline with palm trees and a cream paper heartbeat running above the water](https://mohales-deis.vercel.app/playthings/pc-vitals.jpg)](https://mohales-deis.vercel.app/playthings/pc-vitals/)
+[![PC Vitals, tells you when your computer is about to run out of room: a cut-paper Miami skyline with palm trees and a cream paper heartbeat running above the water](https://mohales-deis.vercel.app/playthings/pc-vitals-card.jpg)](https://mohales-deis.vercel.app/playthings/pc-vitals/)
 
 **PC Vitals** warns me before my computer runs out of memory. I run heavy: coding agents, a second set doing adversarial testing, Docker, and round after round of tests across three screens. When all of that is going, I want to know memory is running out while I can still close something on my terms, instead of losing the session. It's a small number in the corner that turns amber, then red.
 [Try the interactive manual](https://mohales-deis.vercel.app/playthings/pc-vitals/) · [Read it as a PDF](https://mohales-deis.vercel.app/playthings/pc-vitals/PC-Vitals-manual.pdf)
