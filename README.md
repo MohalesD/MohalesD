@@ -2,7 +2,7 @@
 
 **I build AI products for people who work alone or in very small teams, and I prove they work with evals before I claim anything.**
 
-I'm a Miami-based product manager moving into AI product work after years running people operations for small firms. I ship small, measure what changed, and write down what broke. Most of what I build lives in private repos because it runs inside real businesses, so this page shows four products in detail and counts the rest.
+I'm a Miami-based product manager moving into AI product work after years running people operations for small firms. I ship small, measure what changed, and write down what broke. Most of what I build lives in private repos because it runs inside real businesses, so this page shows four products in detail, one you can download, and counts the rest.
 
 > **Work in progress.** Public links to my evals, product design work, and agentic engineering playbooks are coming soon.
 
@@ -46,6 +46,15 @@ A luxury real estate firm's onboarding was paperwork and email chains. A branded
 Consultants and small recruiting teams are asked for employer branding with no designer and no copywriter. It reads a company's website and brand guideline PDF, translates the consumer brand into an employer brand kit, then drafts a four-week recruiting campaign, designed post cards, and a careers page, all in that company's own colors and fonts.
 **Proof:** spec to live beta in 6 days, against a 7-day target. Tests written first caught 11 real bugs, and independent reviews with no build context found at least 78 more issues. The same build showed me where tests stop: every AI call was broken for days while all of them passed.
 [Live app](https://talent-brand-studio.vercel.app) · open to try for a limited time
+
+---
+
+## Free to download
+
+### PopFocus · open source, MIT license
+People who work for several clients forget to press start, then guess at the end of the week. A popcorn tub that sits on the Windows desktop: one tap switches client, it pauses when you walk away, and it speaks up when you've drifted. A built-in MCP (Model Context Protocol) server lets Claude answer questions about your hours without being able to change them.
+**Proof:** the manual runs the app's real code in your browser. A test in Claude Code caught invoice notes that didn't add up, and the fix is in the release.
+[Install or read the code](https://github.com/MohalesD/popfocus-app) · [Try it in the browser](https://mohales-deis.vercel.app/playthings/popfocus/)
 
 ---
 
