@@ -2,7 +2,7 @@
 
 **I build AI products for people who work alone or in very small teams, and I prove they work with evals before I claim anything.**
 
-I'm a Miami-based product manager moving into AI product work after years running people operations for small firms. I ship small, measure what changed, and write down what broke. Most of what I build lives in private repos because it runs inside real businesses, so this page shows four products in detail, one you can download, and counts the rest.
+I'm a Miami-based product manager moving into AI product work after years running people operations for small firms. I ship small, measure what changed, and write down what broke. Most of what I build lives in private repos because it runs inside real businesses, so this page shows four products in detail, two you can download, and counts the rest.
 
 > **Work in progress.** Public links to my evals, product design work, and agentic engineering playbooks are coming soon.
 
@@ -55,6 +55,11 @@ Consultants and small recruiting teams are asked for employer branding with no d
 People who work for several clients forget to press start, then guess at the end of the week. A popcorn tub that sits on the Windows desktop: one tap switches client, it pauses when you walk away, and it speaks up when you've drifted. A built-in MCP (Model Context Protocol) server lets Claude answer questions about your hours without being able to change them.
 **Proof:** the manual runs the app's real code in your browser. A test in Claude Code caught invoice notes that didn't add up, and the fix is in the release.
 [Install or read the code](https://github.com/MohalesD/popfocus-app) · [Try it in the browser](https://mohales-deis.vercel.app/playthings/popfocus/)
+
+### MoSnip · open source, MIT license
+The built-in Windows snipping tool kept opening late, and it was worst in webinars. MoSnip is there the moment you press the key: drag, let go, paste. It can also watch a webinar, save each new slide by itself, then set aside the near-duplicates.
+**Proof:** the whole program is one C# file you can read, built on your own PC with the compiler Windows already has. GitHub installs it, scans it and starts it on real Windows after every change.
+[Install or read the code](https://github.com/MohalesD/mosnip-app) · [Try it in the browser](https://mohales-deis.vercel.app/playthings/mosnip/)
 
 ---
 
