@@ -2,7 +2,7 @@
 
 **I build AI products for people who work alone or in very small teams, and I prove they work with evals before I claim anything.**
 
-I'm a Miami-based product manager moving into AI product work after years running people operations for small firms. I ship small, measure what changed, and write down what broke. Most of what I build lives in private repos because it runs inside real businesses, so this page shows four products in detail, two you can download, and counts the rest.
+I'm a Miami-based product manager moving into AI product work after years running people operations for small firms. I ship small, measure what changed, and write down what broke. Most of what I build lives in private repos because it runs inside real businesses, so this page shows five products in detail, two you can download, and counts the rest.
 
 > **Work in progress.** Public links to my evals, product design work, and agentic engineering playbooks are coming soon.
 
@@ -26,7 +26,7 @@ I'm a Miami-based product manager moving into AI product work after years runnin
 
 ---
 
-## Four products up close
+## Five products up close
 
 ### AI Builder Journal · live
 Solo builders lose ideas between sessions. A journal that captures notes by typing, voice, or live transcription, turns raw ideas into structured prompts, tracks builds, and hands ideas to Ada Coach for discovery.
@@ -46,6 +46,11 @@ A luxury real estate firm's onboarding was paperwork and email chains. A branded
 Consultants and small recruiting teams are asked for employer branding with no designer and no copywriter. It reads a company's website and brand guideline PDF, translates the consumer brand into an employer brand kit, then drafts a four-week recruiting campaign, designed post cards, and a careers page, all in that company's own colors and fonts.
 **Proof:** spec to live beta in 6 days, against a 7-day target. Tests written first caught 11 real bugs, and independent reviews with no build context found at least 78 more issues. The same build showed me where tests stop: every AI call was broken for days while all of them passed.
 [Live app](https://talent-brand-studio.vercel.app) · open to try for a limited time
+
+### HR Initiative Desk · hackathon winner
+HR work agreed in meetings gets lost between the notes and the task list. A desk that reads meeting notes and proposes HR tasks for a person to approve, with sensitive items sealed to the people allowed to see them.
+**Proof:** I conceived the product, set its direction, wrote the specs and led a five-person team to build it in a 48-hour hackathon, with evals, an MCP server and a voice agent. My Claude Code harness and I wrote about 95% of the lines in the repo; the team contributed docs, test fixtures, scripts and review.
+[Live demo](https://hr-initiative-mvp.vercel.app/)
 
 ---
 
@@ -104,4 +109,4 @@ Small things I build because I wanted one. No client, no roadmap.
 
 [LinkedIn](https://www.linkedin.com/in/mohalesdeis)
 
-*Last updated: 2026-12-20*
+*Last updated: 2026-12-23*
